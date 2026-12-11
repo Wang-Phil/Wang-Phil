@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="100" viewBox="0 0 560 100" role="img" aria-labelledby="title">
+<title id="title">Kubernetes, JavaScript, MySQL, Docker, Java, ESLint and Nginx</title>
+<rect x="4" y="5" width="132" height="36" rx="8" fill="#326ce5"/><text x="70" y="28" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif" font-size="14">Kubernetes</text>
+<rect x="144" y="5" width="132" height="36" rx="8" fill="#a57600"/><text x="210" y="28" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif" font-size="14">JavaScript</text>
+<rect x="284" y="5" width="132" height="36" rx="8" fill="#00758f"/><text x="350" y="28" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif" font-size="14">MySQL</text>
+<rect x="424" y="5" width="132" height="36" rx="8" fill="#087cb8"/><text x="490" y="28" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif" font-size="14">Docker</text>
+<rect x="74" y="55" width="132" height="36" rx="8" fill="#b44a13"/><text x="140" y="78" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif" font-size="14">Java</text>
+<rect x="214" y="55" width="132" height="36" rx="8" fill="#6b46c1"/><text x="280" y="78" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif" font-size="14">ESLint</text>
+<rect x="354" y="55" width="132" height="36" rx="8" fill="#168038"/><text x="420" y="78" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif" font-size="14">Nginx</text>
+</svg>
